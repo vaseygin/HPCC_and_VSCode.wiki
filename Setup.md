@@ -3,4 +3,4 @@ The information presented here assumes you are following along on MSU's [High Pe
 ## Using OnDemand
 OnDemand is a browser based service through MSU that lets you access the HPCC and many of its available software. To access OnDemand, use this link: [https://ondemand.hpcc.msu.edu/pun/sys/dashboard/](https://ondemand.hpcc.msu.edu/pun/sys/dashboard/). You may need to login using your MSU credentials, but it will take you to the below page
 
-![OnDemand Home](Screenshots/OnDemand_home.png)
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/OnDemand_home.png" alt="alt text" width="50%">
