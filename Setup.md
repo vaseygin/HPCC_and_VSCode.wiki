@@ -81,6 +81,6 @@ Select `dev-intel18` and a new window will open. This new window may take a mome
 
 | Local Window  | Remote (HPCC) Window|
 | ------------- | ------------- |
-| <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner" width="50%">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner" width="50%">  |
+| <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner">  |
 
 
