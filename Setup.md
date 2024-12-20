@@ -84,4 +84,4 @@ Select `dev-intel18` and a new window will open. This new window may take a mome
 | Lower Left Corner | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner">  |
 | Terminal | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal_zoom.png" alt="local_terminal">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_terminal.png" alt="remote_terminal">  |
 
-
+Opening a terminal in the remote HPCC window will be equivalent to the terminal you opened through OnDemand!
