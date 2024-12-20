@@ -77,10 +77,11 @@ You can now save this file and close it.
 
 Everything above this section on VSCode is single time setup and does not need to be repeated. Now to actually access the HPCC, click the blue icon at the bottom of the screen again and select `Connect to Host`. Now you should see two hosts listed as options: `hpcc.msu.edu` and `dev-intel18`.
 
-Select `dev-intel18` and a new window will open. This new window may take a moment to load, but this window is accessing the HPCC just like through OnDemand! Below is a side by side of the bottom left corner of the VSCode windows showing one is not accessing the remote HPCC system while the other is.
+Select `dev-intel18` and a new window will open. This new window may take a moment to load, but this window is accessing the HPCC just like through OnDemand! Below is a side by side of an example of how various components look for a local VSCode window versus a remote one. Note yours may look slightly different depending on whether you are using a Mac or a Windows computer.
 
-| Local Window  | Remote (HPCC) Window|
-| ------------- | ------------- |
-| <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner">  |
+|     | Local Window  | Remote (HPCC) Window|
+| --- | ------------- | ------------- |
+| Lower Left Corner | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner">  |
+| Terminal | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal_zoom.png" alt="local_terminal">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_terminal.png" alt="remote_terminal">  |
 
 
