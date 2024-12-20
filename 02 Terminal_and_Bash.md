@@ -25,4 +25,4 @@ The below table has some useful terminal commands, their functions, and occasion
 
 Little intro to bash scripts and how they're helpful here
 
-[Next: Compiling in VSCode](03 Compiling_in_VSCOde)
+[Next: Compiling in VSCode](03_Compiling_in_VSCOde)
