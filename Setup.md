@@ -1,0 +1,6 @@
+The information presented here assumes you are following along on MSU's [High Performance Computing Center (HPCC)](https://icer.msu.edu/for-hpcc-users). There are a few ways to access the HPCC system, many of which are documented [here](https://docs.icer.msu.edu/accessHPCC_overview/). Below are two possible methods. Accessing through [OnDemand](https://ondemand.hpcc.msu.edu/pun/sys/dashboard/) is a nice quick way to get started, but using [Visual Studio Code (VS Code)](https://code.visualstudio.com/) can also be incredibly useful. This section will walk through how to access a terminal environment using each method.
+
+## Using OnDemand
+OnDemand is a browser based service through MSU that lets you access the HPCC and many of its available software. To access OnDemand, use this link: [https://ondemand.hpcc.msu.edu/pun/sys/dashboard/](https://ondemand.hpcc.msu.edu/pun/sys/dashboard/). You may need to login using your MSU credentials, but it will take you to the below page
+
+![OnDemand Home](Screenshots/OnDemand_home.png)
