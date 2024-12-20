@@ -85,3 +85,7 @@ Select `dev-intel18` and a new window will open. This new window may take a mome
 | Terminal | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal_zoom.png" alt="local_terminal">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_terminal.png" alt="remote_terminal">  |
 
 Opening a terminal in the remote HPCC window will be equivalent to the terminal you opened through OnDemand!
+
+The nice thing about VSCode is you can have a file browser, editor, and terminal for the HPCC all in once place. If you go to the top icon in the left bar of your remote HPCC VSCode window (labeled `Explorer` if you hover your mouse over it), you can click it, click `Open Folder` then select a folder you would like to look at. You can then click on files in the file browser on the left to open them in the VSCode editor.
+
+[Next: Terminal and Bash](Terminal_and_Bash)
