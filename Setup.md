@@ -3,11 +3,11 @@ The information presented here assumes you are following along on MSU's [High Pe
 ## Using OnDemand
 OnDemand is a browser based service through MSU that lets you access the HPCC and many of its available software. To access OnDemand, use this link: [https://ondemand.hpcc.msu.edu/pun/sys/dashboard/](https://ondemand.hpcc.msu.edu/pun/sys/dashboard/). You will need to login using your MSU credentials, but it will take you to the below page
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/OnDemand_home.png" alt="OnDemand_home" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/OnDemand_home.png" alt="OnDemand_home" width="100%">
 
 Clicking on the `>_ Development Nodes` tab at the top of the screen will provide a list of available resources you can access. The names correspond to the hardware available, but for the sake of this tutorial let's go ahead and access the `dev-intel18` nodes. Clicking on this name will open a terminal in a new tab.
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/dev-intel18.png" alt="dev-intel18" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/dev-intel18.png" alt="dev-intel18" width="100%">
 
 This terminal is running on the HPCC and has access to your HPCC filesystem, not your local files on your computer.
 
@@ -20,15 +20,15 @@ While the setup for VSCode is more in depth than OnDemand, you will only need to
 
 Open VSCode and it should look something like this. You may have slightly fewer icons than in the screenshot below, but that's ok.
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/VSCode_home.png" alt="VSCode" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/VSCode_home.png" alt="VSCode" width="100%">
 
 On the left side of the screen is the extension icon <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/extensions_icon.png" alt="extensions" width="20px">. Click this icon, search for the `Remote - SSH` extension, and click install.
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_ssh.png" alt="ssh_extension" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_ssh.png" alt="ssh_extension" width="100%">
 
 Now go up to the top bar in VSCode, click `Terminal`, and then `New Terminal`. This will open a terminal at the bottom of the screen. This terminal currently has access to your local computer, and not the HPCC.
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal.png" alt="local_terminal" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal.png" alt="local_terminal" width="100%">
 
 ### Setting up to Access the HPCC
 
