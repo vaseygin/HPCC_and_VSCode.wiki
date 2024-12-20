@@ -22,3 +22,7 @@ The below table has some useful terminal commands, their functions, and occasion
 |`vim filename` | Open `filename` in a terminal editor. | Once editor is open press `i` for insert, navigate with arrow keys, `esc` to exit insert mode, then `:wq` to save (write) changes and go back to the terminal (quit). |
 
 ## Bash Scripts
+
+Little intro to bash scripts and how they're helpful here
+
+[Next: Compiling in VSCode](Compiling_in_VSCOde)
