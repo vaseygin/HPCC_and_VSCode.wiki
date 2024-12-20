@@ -88,4 +88,4 @@ Opening a terminal in the remote HPCC window will be equivalent to the terminal 
 
 The nice thing about VSCode is you can have a file browser, editor, and terminal for the HPCC all in once place. If you go to the top icon in the left bar of your remote HPCC VSCode window (labeled `Explorer` if you hover your mouse over it), you can click it, click `Open Folder` then select a folder you would like to look at. You can then click on files in the file browser on the left to open them in the VSCode editor.
 
-[Next: Terminal and Bash](Terminal_and_Bash)
+[Next: Terminal and Bash](02 Terminal_and_Bash)
