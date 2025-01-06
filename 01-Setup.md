@@ -7,7 +7,7 @@ OnDemand is a browser based service through MSU that lets you access the HPCC an
 
 Clicking on the `>_ Development Nodes` tab at the top of the screen will provide a list of available resources you can access. The names correspond to the hardware available, but for the sake of this tutorial let's go ahead and access the `dev-intel18` nodes. Clicking on this name will open a terminal in a new tab.
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/dev-intel18.png" alt="dev-intel18" width="100%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/dev_intel18.png" alt="dev-intel18" width="100%">
 
 This terminal is running on the HPCC and has access to your HPCC filesystem, not your local files on your computer.
 
