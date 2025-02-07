@@ -15,7 +15,7 @@ g++ main.cpp -o executible      # build the executible
 
 The output of these commands should look something like below
 
-<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/debugging_wrong_output.png" alt="alt text" width="50%">
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/debugging_wrong_output.png" alt="alt text" width="75%">
 
 This code didn't throw an error, but notice the output says the program should've gotten 10.3, but it calculated 5. So there's an error somewhere. Now this is a very short program and all contained in a single file, so you may just be able to open the file and find what's wrong. However, for more complicated codes it may not be so obvious where to start. Let's setup a debugger for this simple example.
 
