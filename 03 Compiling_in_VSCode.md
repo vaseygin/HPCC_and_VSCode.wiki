@@ -21,15 +21,15 @@ This code didn't throw an error, but notice the output says the program should'v
 
 ## Configure the Debugger
 
-Open the `VSCode_Debugger` folder in VS Code so all its contained files/subdirectories are displayed in the VS Code side bar.
+Open the `VSCode_Debugger` folder in VS Code so all its contained files/subdirectories are displayed in the VS Code side bar as shown below.
 
-Create a folder called `.vscode`. This folder will contain the files used so that when you have the `VSCode_Debugger` folder open in VS Code, it knows what program you will be debugging.
+<img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/debugger_folder.png" alt="alt text" width="50%">
 
-In this folder we will need two files: `launch.json` and `tasks.json`.
+Notice there is a folder here named `.vscode` containing two file: `tasks.json` and `launch.json`.
 
-### Compile Code
+### Compile the Code
 
-In the `.vscode` folder, create the file `tasks.json` with the following contents:
+The `tasks.json` files specifies instructions for how the debugger should compile your code.
 
 ```
 {
@@ -41,7 +41,7 @@ In the `.vscode` folder, create the file `tasks.json` with the following content
             "command": "g++",
             "args": [
                 "-std=c++11",
-                "-O2",
+                "-O0",
                 "-Wall",
                 "-g",
                 "main.cpp",
@@ -52,12 +52,11 @@ In the `.vscode` folder, create the file `tasks.json` with the following content
     ],
 }
 ```
-
-This creates the task that must be run before you can begin debugging, specifically building the executible. This command builds the executible in the same way you do in a terminal, but now with some extra debugging flags added. Notice here that the command parameter is what you ran in the terminal previously.
+This command builds the executible in the same way you do in a terminal, but now with some extra debugging flags added. This would be equivalent to running `g++ -std=c++11 -O0 -Wall -g main.cpp -o executible` in a terminal. Go ahead and try runnning that yourself. You should see a little more helpful output compared to how we compiled the program previously.
 
 ### Running with the Debugger
 
-In the `.vscode` folder, create the file `launch.json` with the following contents:
+The second file in the `.vscode` folder is `launch.json`, which specifies how to actually run your code.
 
 <pre><code>
 {
@@ -98,7 +97,7 @@ In the `.vscode` folder, create the file `launch.json` with the following conten
   }
 </code></pre>
 
-This file defines what file is to be run with the debugger. Note `${workspaceFolder}` is used in multiple places and is the path of the folder opened in VS Code (assumed here to be the `VSCode_Debugger` folder). The bolded parts highlight some of the key components of the command, namely
+Note `${workspaceFolder}` is used in multiple places and is the path of the folder opened in VS Code (assumed here to be the `VSCode_Debugger` folder). The bolded parts highlight some of the key components of the command, namely
 
 * `program`: defines what file is to be run. In this case, it links to the `executible` file. 
 * `args`: the command line arguments passed to the executible.
@@ -106,7 +105,7 @@ This file defines what file is to be run with the debugger. Note `${workspaceFol
 
 Now if you click the debug icon in the left column (looks like a play button with a bug on it just above the extensions icon), a panel should open with a green play button labeled `(gdb) Launch`. Clicking this button will compile and execute athena++ on the Shu-Osher problem.
 
-Two terminals will open during this process. This first will be titled `conf and make`, which was the label of the task in `tasks.json`. This will contain the output from loading the needed modules, configuring athena++, and compiling. The second will be titled `cppdbg: athena` and will contain the output from running athena++.
+Two terminals will open during this process. This first will be titled `conf and make`, which was the label of the task in `tasks.json`. This will contain the output from processes in the `tasks.json` file.
 
 ## Using the Debugger
 
