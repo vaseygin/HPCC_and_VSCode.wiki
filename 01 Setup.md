@@ -75,7 +75,6 @@ You can now save this file and close it.
 
 The following links to various components of the HPCC documentation provide more detail on this proces:
  * [Connecting using VS Code](https://docs.icer.msu.edu/Connect_over_SSH_with_VS_Code/)
- * 
  * [Proxy Jumps](https://docs.icer.msu.edu/An_SSH_tunneling_via_multiple_hops/#using-proxyjump)
  * [Using ssh keys](https://docs.icer.msu.edu/SSH_Key-Based_Authentication/)
 
@@ -90,8 +89,6 @@ Select `dev-intel18` and a new window will open. This new window may take a mome
 | Lower Left Corner | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_corner.png" alt="local_corner">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_corner.png" alt="remote_corner">  |
 | Terminal | <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/local_terminal_zoom.png" alt="local_terminal">  |  <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/remote_terminal.png" alt="remote_terminal">  |
 
-Opening a terminal in the remote HPCC window will be equivalent to the terminal you opened through OnDemand!
-
-The nice thing about VSCode is you can have a file browser, editor, and terminal for the HPCC all in once place. If you go to the top icon in the left bar of your remote HPCC VSCode window (labeled `Explorer` if you hover your mouse over it), you can click it, click `Open Folder` then select a folder you would like to look at. You can then click on files in the file browser on the left to open them in the VSCode editor.
+The nice thing about VSCode is you can have a file browser, editor, and terminal for the HPCC all in one place. If you go to the top icon in the left bar of your remote HPCC VSCode window (labeled `Explorer` if you hover your mouse over it), you can click it, click `Open Folder`, then select a folder you would like to look at. You can then click on files in the file browser on the left to open them in the VSCode editor.
 
 [Next: Terminal and Bash](02_Terminal_and_Bash)
