@@ -6,7 +6,7 @@ Once you've remoted into the HPCC using VS Code you will need to install the C/C
 <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/debugger_extension.png" alt="alt text" width="50%">
 
 ## Example Program
-Let's consider in the provided program `main.cpp` in the `VSCode_Debugger` folder. The standard way to run this would be to go to the terminal in VS Code, type out the compile command, then run the executible. This can be done with the below commands
+Let's consider the provided program `main.cpp` in the `VSCode_Debugger` folder. The standard way to run this would be to go to the terminal in VS Code, type out the compile command, then run the executible. This can be done with the below commands
 
 ```
 g++ main.cpp -o executible      # build the executible
@@ -103,9 +103,9 @@ Note `${workspaceFolder}` is used in multiple places and is the path of the fold
 * `args`: the command line arguments passed to the executible.
 * `preLaunchTask`: the name of the task that must be run before the executible. This name must match the `label` argument in `tasks.json`.
 
-Now if you click the debug icon in the left column (looks like a play button with a bug on it just above the extensions icon), a panel should open with a green play button labeled `(gdb) Launch`. Clicking this button will compile and execute athena++ on the Shu-Osher problem.
+Now if you click the debug icon in the left column (looks like a play button with a bug on it just above the extensions icon), a panel should open with a green play button labeled `(gdb) Launch`. Clicking this button will compile and execute our program in `main.cpp`.
 
-Two terminals will open during this process. This first will be titled `conf and make`, which was the label of the task in `tasks.json`. This will contain the output from processes in the `tasks.json` file.
+Two terminals will open during this process. This first will be titled `conf and make`, which was the label of the task in `tasks.json`. This will contain the output from processes in the `tasks.json` file. The second is where the code actually runs and where the output goes.
 
 ## Using the Debugger
 
@@ -127,3 +127,5 @@ There are also controls at the top of the window for easily controlling the debu
 * `step out`: continue execution to back out to the function that called the current function you're in
 * `restart`: restart the debugger
 * `stop`: stop the debugger
+
+If you step through the code line by line, notice you can see what variables are updated as each line execute, which can be really helpful for complicated or poorly documented code!
