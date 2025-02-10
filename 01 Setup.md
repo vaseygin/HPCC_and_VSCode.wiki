@@ -38,7 +38,7 @@ In the terminal, type the below commands. This tutorial will not be covering the
 cd ~
 mkdir -p .ssh
 cd .ssh
-ssh-keygen
+ssh-keygen -t rsa -b 4096
 ```
 You will be prompted for a file name and password, but just press enter at both of these prompts. This will result in a file named `id_rsa.pub`. Type `cat id_rsa.pub` into the terminal. The output should be `ssh-rsa` followed by a bunch of characters and ending with something like `username@computer_name`.
 
@@ -72,6 +72,12 @@ Host dev-intel18
 ```
 
 You can now save this file and close it.
+
+The following links to various components of the HPCC documentation provide more detail on this proces:
+ * [Connecting using VS Code](https://docs.icer.msu.edu/Connect_over_SSH_with_VS_Code/)
+ * 
+ * [Proxy Jumps](https://docs.icer.msu.edu/An_SSH_tunneling_via_multiple_hops/#using-proxyjump)
+ * [Using ssh keys](https://docs.icer.msu.edu/SSH_Key-Based_Authentication/)
 
 ### Access the HPCC
 
