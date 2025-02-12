@@ -129,3 +129,19 @@ There are also controls at the top of the window for easily controlling the debu
 * `stop`: stop the debugger
 
 If you step through the code line by line, notice you can see what variables are updated as each line execute, which can be really helpful for complicated or poorly documented code!
+
+## Adapting to Your Code
+
+You'll need to make changes to the key parameters described above to adapt this to your own code. Couple suggestions for things you might run into:
+
+* You may sometimes have multiple commands you need to run before actually running your code. This can be accomplished in a number of ways:
+    * Put multiple terminal commands as a single line with the `command` parameter in `tasks.json`.
+    * Create multiple tasks in `tasks.json` with unique names, then create an extra task with the content `"dependsOn": ['Name1', 'Name2']` where these are the names of the other tasks you created. Make this new extra task the one referenced with the `preLaunchTask` parameter in `launch.json`.
+* You must ensure whatever you are compiling is in debug mode. The provided example flags generally work if you're calling `g++` yourself, but some other alternatives
+    * If you are using `cmake`, add `-DCMAKE_BUILD_TYPE=Debug` to your command
+    * If you are using `make`, check if your makefile contains a debugging option with extra flags. If it doesn't you may need to create this option yourself.
+* The debugger tends not to like code that runs in parallel. Use the debugger for your code compiled without any parallel libraries.
+* If you need to load specific modules before compiling your code
+    * You will need to load your specific modules as the first task in `tasks.json`. All tasks executed use the same terminal, so this should only need to be done once for your tasks.
+    * As your final task/command in `tasks.json`, do `printenv > .env`. This stores all your environment variables in a file to use when your code actually executes.
+    * In the `configurations` section of `launch.json`, add `"envFile":"${workspaceFolder}/.env"`. This will make sure the same environment used for building your code is used for running the code.
