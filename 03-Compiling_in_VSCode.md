@@ -6,11 +6,11 @@ Once you've remoted into the HPCC using VS Code you will need to install the C/C
 <img src="https://github.com/vaseygin/HPCC_and_VSCode/blob/main/Screenshots/debugger_extension.png" alt="alt text" width="50%">
 
 ## Example Program
-Let's consider the provided program `main.cpp` in the `VSCode_Debugger` folder. The standard way to run this would be to go to the terminal in VS Code, type out the compile command, then run the executible. This can be done with the below commands
+Let's consider the provided program `main.cpp` in the `VSCode_Debugger` folder. The standard way to run this would be to go to the terminal in VS Code, type out the compile command, then run the executable. This can be done with the below commands
 
 ```
-g++ main.cpp -o executible      # build the executible
-./executible                    # run the executible
+g++ main.cpp -o executable      # build the executable
+./executable                    # run the executable
 ```
 
 The output of these commands should look something like below
@@ -46,13 +46,13 @@ The `tasks.json` files specifies instructions for how the debugger should compil
                 "-g",
                 "main.cpp",
                 "-o",
-                "executible"
+                "executable"
             ],
         }
     ],
 }
 ```
-This command builds the executible in the same way you do in a terminal, but now with some extra debugging flags added. This would be equivalent to running `g++ -std=c++11 -O0 -Wall -g main.cpp -o executible` in a terminal. Go ahead and try runnning that yourself. You should see a little more helpful output compared to how we compiled the program previously.
+This command builds the executable in the same way you do in a terminal, but now with some extra debugging flags added. This would be equivalent to running `g++ -std=c++11 -O0 -Wall -g main.cpp -o executable` in a terminal. Go ahead and try runnning that yourself. You should see a little more helpful output compared to how we compiled the program previously.
 
 ### Running with the Debugger
 
@@ -73,7 +73,7 @@ The second file in the `.vscode` folder is `launch.json`, which specifies how to
             "name": "(gdb) Launch",
             "type": "cppdbg",
             "request": "launch",
-            <b><mark>"program": "${workspaceFolder}/executible"</mark></b>,
+            <b><mark>"program": "${workspaceFolder}/executable"</mark></b>,
             <b><mark>"args": ["-i", "${workspaceFolder}/input.txt"]</mark></b>,
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
@@ -99,13 +99,30 @@ The second file in the `.vscode` folder is `launch.json`, which specifies how to
 
 Note `${workspaceFolder}` is used in multiple places and is the path of the folder opened in VS Code (assumed here to be the `VSCode_Debugger` folder). The bolded parts highlight some of the key components of the command, namely
 
-* `program`: defines what file is to be run. In this case, it links to the `executible` file. 
-* `args`: the command line arguments passed to the executible.
-* `preLaunchTask`: the name of the task that must be run before the executible. This name must match the `label` argument in `tasks.json`.
+* `program`: defines what file is to be run. In this case, it links to the `executable` file. 
+* `args`: the command line arguments passed to the executable.
+* `preLaunchTask`: the name of the task that must be run before the executable. This name must match the `label` argument in `tasks.json`.
 
 Now if you click the debug icon in the left column (looks like a play button with a bug on it just above the extensions icon), a panel should open with a green play button labeled `(gdb) Launch`. Clicking this button will compile and execute our program in `main.cpp`.
 
 Two terminals will open during this process. This first will be titled `conf and make`, which was the label of the task in `tasks.json`. This will contain the output from processes in the `tasks.json` file. The second is where the code actually runs and where the output goes.
+
+## Common Errors
+There are some common errors encountered when following along this process.
+### I get an message/error when I hit the play button
+Is only the `VSCode_Debugger` folder displayed in the file browser window in VS Code?
+* Check only the `VSCode_Debugger` folder is displayed in the folder browser at left. If you see other directories listed, the debugger will not work. VS Code looks for the `.vscode` folder in the currently open directory. If you have another folder open that doesn't have this folder and its files in it, VS Code doesn't know how to run the debugger.
+Are you remoted into `hpcc.msu.edu` instead of a development node?
+* The debugger will not work unless you are on a development node (like `dev-intel18`). Double check this by seeing what is displayed in the blue box in the lower left corner of the window. If it shows `<>` you are on your local computer and not the HPCC. Click the blue button and connect to a development node like `dev-intel18`. Look through the [Setup](01_Setup) section on how to do this if unsure. If it says `hpcc.msu.edu`, click the blue button at bottom left and select a development node. If you do not see any listed, check out the [Setup](01_Setup) section for how to set this up.
+
+### When I run the debugger the code doesn't pause
+Do you have a breakpoint set?
+* Double check you have a breakpoint set (the red dot next to a line number or check the `BREAKPOINTS` section in the left panel of the debugger tab)
+Are you remoted into `hpcc.msu.edu` instead of a development node?
+* The debugger will not work unless you are on a development node (like `dev-intel18`). Double check this by seeing what is displayed in the blue box in the lower left corner of the window. If it shows `<>` you are on your local computer and not the HPCC. Click the blue button and connect to a development node like `dev-intel18`. Look through the [Setup](01_Setup) section on how to do this if unsure. If it says `hpcc.msu.edu`, click the blue button at bottom left and select a development node. If you do not see any listed, check out the [Setup](01_Setup) section for how to set this up.
+
+### I get a host key has changed error when I try to connect.
+On your local computer, navigate to `.ssh` where you will find a file named `known_hosts`. Delete this file then try connecting again. You will get a message asking if you're sure you want to connect, but just answer yes.
 
 ## Using the Debugger
 
