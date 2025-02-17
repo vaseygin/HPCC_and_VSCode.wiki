@@ -109,15 +109,18 @@ Two terminals will open during this process. This first will be titled `conf and
 
 ## Common Errors
 There are some common errors encountered when following along this process.
+
 ### I get an message/error when I hit the play button
 Is only the `VSCode_Debugger` folder displayed in the file browser window in VS Code?
 * Check only the `VSCode_Debugger` folder is displayed in the folder browser at left. If you see other directories listed, the debugger will not work. VS Code looks for the `.vscode` folder in the currently open directory. If you have another folder open that doesn't have this folder and its files in it, VS Code doesn't know how to run the debugger.
+
 Are you remoted into `hpcc.msu.edu` instead of a development node?
 * The debugger will not work unless you are on a development node (like `dev-intel18`). Double check this by seeing what is displayed in the blue box in the lower left corner of the window. If it shows `<>` you are on your local computer and not the HPCC. Click the blue button and connect to a development node like `dev-intel18`. Look through the [Setup](01_Setup) section on how to do this if unsure. If it says `hpcc.msu.edu`, click the blue button at bottom left and select a development node. If you do not see any listed, check out the [Setup](01_Setup) section for how to set this up.
 
 ### When I run the debugger the code doesn't pause
 Do you have a breakpoint set?
 * Double check you have a breakpoint set (the red dot next to a line number or check the `BREAKPOINTS` section in the left panel of the debugger tab)
+
 Are you remoted into `hpcc.msu.edu` instead of a development node?
 * The debugger will not work unless you are on a development node (like `dev-intel18`). Double check this by seeing what is displayed in the blue box in the lower left corner of the window. If it shows `<>` you are on your local computer and not the HPCC. Click the blue button and connect to a development node like `dev-intel18`. Look through the [Setup](01_Setup) section on how to do this if unsure. If it says `hpcc.msu.edu`, click the blue button at bottom left and select a development node. If you do not see any listed, check out the [Setup](01_Setup) section for how to set this up.
 
