@@ -86,7 +86,7 @@ This is completed for us in the file `hpcc_job.sh` as below.
 ```
 #!/bin/bash --login
 
-#SBATCH --time=00:03:00              # 6 minutes run time
+#SBATCH --time=00:03:00              # 3 minute run time
 #SBATCH --nodes=1                    # 1 node
 #SBATCH --ntasks-per-node=1          # 1 task (thing to run) per node
 #SBATCH --cpus-per-task=1            # 1 cpu per task
@@ -101,6 +101,9 @@ echo "Create the file structure..."
 
 # run the program
 ./process_files.sh
+
+# extra command to wait for 2 minutes so we can practice terminal commands for managing this job
+#sleep 2m
 ```
 
 Notice a few things compared to before:
